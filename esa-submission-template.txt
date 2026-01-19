@@ -1,10 +1,10 @@
 作品名称：清醒上网 - 网络防沉迷 Web 应用
 
 作品访问 URL（在 ESA Pages 上部署完成后的访问地址）：
-例如：https://your-anti-addiction.pages.esa.aliyun.com
+https://anti-addiction.2b7c6ce6.er.aliyun-esa.net
 
 Github 仓库地址（需为公开仓库）：
-例如：https://github.com/your-name/anti-addiction-esa
+https://github.com/xiaobing2/anti-addiction
 
 作品说明（可直接复制到天池提交结果处使用，可按需微调）：
 
